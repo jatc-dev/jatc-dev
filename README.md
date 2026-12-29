@@ -12,6 +12,11 @@
 
 El código de ProSolutions y TransCamacho es privado; el de las tres demostraciones está en mis repositorios.
 
+### Kits de Excel
+
+- [Turnos y Nómina 2027](https://jatc.dev/turnos-y-nomina?utm_source=github): para pagar por turnos en negocios de 2 a 10 empleados. $59.900.
+- [Pagos del Hogar 2027](https://jatc.dev/pagos-del-hogar?utm_source=github): para pagarle bien a quien trabaja en tu casa, por días o por meses. $39.900.
+
 ### Con qué trabajo
 
 TypeScript, React, Node.js, PostgreSQL y Cloudflare.
